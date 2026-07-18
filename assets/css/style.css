@@ -127,6 +127,11 @@ h1 {
     display: block;
 }
 
+.house-section,
+.people-section {
+    padding: 0 1em;
+}
+
 .about-info {
     margin-bottom: 50px;
 }
@@ -172,4 +177,40 @@ h1 {
 .main-footer-link {
     text-decoration: underline;
     padding: 10px 5px;
+}
+
+
+
+@media (max-width: 992px) {
+    .grid-struct {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .grid-struct {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+        width: 100%;
+        text-align: center;
+    }
+    
+    .bold-bg {
+        display: inline-block; 
+        margin: 5px;
+        padding: 3px 10px;
+    }
+
+    .main-header-nav {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .nav-logo,
+    .nav-links  {
+        margin: 0 auto;
+    }
 }
