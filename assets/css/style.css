@@ -3,6 +3,8 @@
     --link-hover-color: rgb(191, 191, 191);
     --main-light-color: white;
     --main-border-color: rgba(128, 128, 128, 0.185);
+    --main-desc-color: #7a7a7a;
+    --main-btn-color: #f1f1f1;
 }
 
 * {
@@ -13,6 +15,7 @@
 
 body {
     font-family: sans-serif;
+    line-height: 1.5;
 }
 
 a {
@@ -94,12 +97,12 @@ h1 {
 
 .card-h2 {
     font-size: 1.5rem;
-    margin: 60px 0 50px;
+    margin: 60px 0 20px;
     border-bottom: 1px solid var(--main-border-color);
     padding: 20px 0;
 }
 
-.grid-house {
+.grid-struct {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 15px;
@@ -119,7 +122,39 @@ h1 {
     padding: 10px;
 }
 
-.grid-house-img {
+.grid-img {
     width: 100%;
     display: block;
+}
+
+.about-info {
+    margin-bottom: 50px;
+}
+
+.people-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.people-img-filter {
+    filter: grayscale(80%);
+}
+
+.card-h3 {
+    font-size: 1.5rem;
+}
+
+.people-card-desc {
+    color: var(--main-desc-color);
+}
+
+.people-card-link {
+    text-align: center;
+    background-color: var(--main-btn-color);
+    padding: 10px;
+}
+
+.people-card-link:hover {
+    background-color: var(--link-hover-color);
 }
